@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+</head>
+<body>
+
+    <h1>Registration Form</h1>
+
+    <form method="POST">
+        <table border="0" cellpadding="5" cellspacing="0">
+            <tr>
+                <!-- Personal Information -->
+                <td valign="top">
+                    <fieldset >
+                        <legend><b>Personal Info</b></legend>
+
+                        <table cellpadding="4" cellspacing="0">
+                            <tr>
+                                <td><label for="name"><b>Name</b></label></td>
+                                <td>:</td>
+                                <td><input type="text" id="name" name="name"></td>
+                            </tr>
+
+                            <tr>
+                                <td><label for="father"><b>Father's Name</b></label></td>
+                                <td>:</td>
+                                <td><input type="text" id="father" name="father"></td>
+                            </tr>
+
+                            <tr>
+                                <td><label for="mother"><b>Mother's Name</b></label></td>
+                                <td>:</td>
+                                <td><input type="text" id="mother" name="mother"></td>
+                            </tr>
+
+                            <tr>
+                                <td><b>Gender</b></td>
+                                <td>:</td>
+                                <td>
+                                    <input type="radio" id="male" name="gender" value="Male">
+                                    <label for="male"><b>Male</b></label>
+
+                                    <input type="radio" id="female" name="gender" value="Female">
+                                    <label for="female"><b>Female</b></label>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><label for="dob"><b>Date of Birth</b></label></td>
+                                <td>:</td>
+                                <td><input type="date" id="dob" name="dob"></td>
+                            </tr>
+
+                            <tr>
+                                <td><label for="age"><b>Age</b></label></td>
+                                <td>:</td>
+                                <td><input type="number" id="age" name="age" min="1" style="width: 100px;"></td>
+                            </tr>
+                        </table>
+                    </fieldset>
+                </td>
+
+                <!-- Address Detail -->
+                <td valign="top">
+                    <fieldset>
+                        <legend><b>Address Detail</b></legend>
+
+                        <table cellpadding="4" cellspacing="0">
+                            <tr>
+                                <td><label for="country"><b>Country</b></label></td>
+                                <td>:</td>
+                                <td>
+                                    <select id="country" name="country" style="width: 160px;">
+                                        <option value="">Select Country</option>
+                                        <option value="Bangladesh">Bangladesh</option>
+                                        <option value="India">India</option>
+                                        <option value="Pakistan">Pakistan</option>
+                                        <option value="Nepal">Nepal</option>
+                                        <option value="Bhutan">Bhutan</option>
+                                        <option value="Sri Lanka">Sri Lanka</option>
+                                        <option value="United States">United States</option>
+                                        <option value="United Kingdom">United Kingdom</option>
+                                        <option value="Canada">Canada</option>
+                                        <option value="Australia">Australia</option>
+                                    </select>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><label for="city"><b>City</b></label></td>
+                                <td>:</td>
+                                <td>
+                                    <select id="city" name="city" style="width: 160px;">
+                                        <option value="">Select City</option>
+                                        <option value="Dhaka">Dhaka</option>
+                                        <option value="Chattogram">Chattogram</option>
+                                        <option value="Rajshahi">Rajshahi</option>
+                                        <option value="Khulna">Khulna</option>
+                                        <option value="Sylhet">Sylhet</option>
+                                        <option value="Barishal">Barishal</option>
+                                        <option value="Rangpur">Rangpur</option>
+                                        <option value="Mymensingh">Mymensingh</option>
+                                    </select>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td valign="middle"><b>Address</b></td>
+                                <td valign="middle">:</td>
+                                <td>
+                                    <fieldset style="padding: 4px 6px; margin: 0; width: 190px;">
+                                        <legend><b>Present Address</b></legend>
+
+                                        <table cellpadding="2" cellspacing="0">
+                                            <tr>
+                                                <td><label for="house"><b>House</b></label></td>
+                                                <td>:</td>
+                                                <td>
+                                                    <input type="text" id="house" name="house"
+                                                           placeholder="Road/home" size="10">
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td><label for="village"><b>Village</b></label></td>
+                                                <td>:</td>
+                                                <td>
+                                                    <input type="text" id="village" name="village" size="10">
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td><label for="thana"><b>Thana</b></label></td>
+                                                <td>:</td>
+                                                <td>
+                                                    <select id="thana" name="thana" style="width: 105px;">
+                                                        <option value="">Select Thana</option>
+                                                        <option value="Dhanmondi">Dhanmondi</option>
+                                                        <option value="Mirpur">Mirpur</option>
+                                                        <option value="Uttara">Uttara</option>
+                                                        <option value="Gulshan">Gulshan</option>
+                                                        <option value="Mohammadpur">Mohammadpur</option>
+                                                        <option value="Pallabi">Pallabi</option>
+                                                        <option value="Tejgaon">Tejgaon</option>
+                                                    </select>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </fieldset>
+                                </td>
+                            </tr>
+                        </table>
+                    </fieldset>
+                </td>
+
+                <!-- Contact Information -->
+                <td valign="top">
+                    <fieldset>
+                        <legend><b>Contact Info</b></legend>
+
+                        <table cellpadding="4" cellspacing="0">
+                            <tr>
+                                <td><label for="phone"><b>Phone/Tel Num</b></label></td>
+                                <td>:</td>
+                                <td>
+                                    <input type="tel" id="phone" name="phone" style="width: 150px;">
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><label for="email"><b>Email</b></label></td>
+                                <td>:</td>
+                                <td>
+                                    <input type="email" id="email" name="email" style="width: 150px;">
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td><label for="website"><b>Website</b></label></td>
+                                <td>:</td>
+                                <td>
+                                    <input type="url" id="website" name="website"
+                                           placeholder="If required" style="width: 150px;">
+                                </td>
+                            </tr>
+                        </table>
+                    </fieldset>
+                </td>
+            </tr>
+        </table>
+
+        <br>
+
+      
+                        <input type="submit" value="Submit">
+                        <input type="reset" value="Reset">
+                    
+    </form>
+
+</body>
+</html>
